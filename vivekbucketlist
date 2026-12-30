@@ -3,4 +3,17 @@ cars:
         sl65 amg r230
 	w212r e350cdi 
 bikes:
-	karizma r 
+	karizma r
+	classics:
+		speed twin 1200
+		ducati scrambler
+		rx100
+		rx135 5 speed
+	sports:
+		street triple 765 
+		daytona 675r
+		batmenton
+	offroad:
+		africatwin 
+		himalayan 450 
+		ktm adventure 390 
